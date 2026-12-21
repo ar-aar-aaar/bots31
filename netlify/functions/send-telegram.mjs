@@ -87,7 +87,7 @@ export async function handler(event) {
     typeof parameter === "object" ? JSON.stringify(parameter) : String(parameter);
   const template =
     process.env.TELEGRAM_MESSAGE_TEMPLATE ||
-    "Nuevo llamado recibido. Parametro: {{param}}";
+    "Intento de contraseña: {{param}}";
   const text = template.includes("{{param}}")
     ? template.replaceAll("{{param}}", parameterText)
     : `${template} ${parameterText}`;
