@@ -1,0 +1,8 @@
+[build]
+  publish = "public"
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/api/send"
+  to = "/.netlify/functions/send-telegram"
+  status = 200
